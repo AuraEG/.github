@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Org-Logo.png" alt="AuraEG Logo" width="500" />
+<img src="https://github.com/AuraEG/.github/blob/main/Org-Logo.png" alt="AuraEG Logo" width="500" />
 
 # AuraEG
 
